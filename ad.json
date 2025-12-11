@@ -1,0 +1,86 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": [
+    {
+      "ad_enable": true,
+      "ad_id": "launch_2025_001",
+      "ad_type": "image",
+      "resource_url": "https://cdn.example.com/ads/ad_001.png",
+      "resource_md5": "a1b23456c7d89ef0011223344556677a",
+      "multi_resource": {
+        "750x1334": "https://cdn.example.com/ads/ad_001_750x1334.png",
+        "1125x2436": "https://cdn.example.com/ads/ad_001_1125x2436.png",
+        "1170x2532": "https://cdn.example.com/ads/ad_001_1170x2532.png",
+        "1284x2778": "https://cdn.example.com/ads/ad_001_1284x2778.png"
+      },
+      "duration": 3,
+      "skip_button": true,
+      "click_url": "https://example.com/a1",
+      "priority": 90,
+      "valid_start": "2025-01-01 00:00:00",
+      "valid_end": "2025-01-31 23:59:59",
+      "show_rules": {
+        "min_app_version": "1.0.0",
+        "max_show_per_day": 2,
+        "only_wifi": false
+      },
+      "track": {
+        "show": "https://api.example.com/track/show/launch_2025_001",
+        "click": "https://api.example.com/track/click/launch_2025_001",
+        "close": "https://api.example.com/track/close/launch_2025_001"
+      }
+    },
+    {
+      "ad_enable": true,
+      "ad_id": "launch_2025_002",
+      "ad_type": "video",
+      "resource_url": "https://cdn.example.com/ads/ad_002.mp4",
+      "resource_md5": "e10adc3949ba59abbe56e057f20f883e",
+      "multi_resource": {
+        "750x1334": "https://cdn.example.com/ads/ad_002_750x1334.mp4",
+        "1125x2436": "https://cdn.example.com/ads/ad_002_1125x2436.mp4",
+        "1284x2778": "https://cdn.example.com/ads/ad_002_1284x2778.mp4"
+      },
+      "duration": 5,
+      "skip_button": true,
+      "click_url": "https://example.com/a2",
+      "priority": 100,
+      "valid_start": "2025-01-05 00:00:00",
+      "valid_end": "2025-01-15 23:59:59",
+      "show_rules": {
+        "min_app_version": "2.0.0",
+        "max_show_per_day": 1,
+        "only_wifi": true
+      },
+      "track": {
+        "show": "https://api.example.com/track/show/launch_2025_002",
+        "click": "https://api.example.com/track/click/launch_2025_002",
+        "close": "https://api.example.com/track/close/launch_2025_002"
+      }
+    },
+    {
+      "ad_enable": false,
+      "ad_id": "launch_2025_003",
+      "ad_type": "image",
+      "resource_url": "https://cdn.example.com/ads/ad_003.png",
+      "resource_md5": "998877aa3344556677889900bbccdde0",
+      "multi_resource": {
+        "750x1334": "https://cdn.example.com/ads/ad_003_750x1334.png",
+        "1125x2436": "https://cdn.example.com/ads/ad_003_1125x2436.png",
+        "1284x2778": "https://cdn.example.com/ads/ad_003_1284x2778.png"
+      },
+      "duration": 3,
+      "skip_button": true,
+      "click_url": "https://example.com/a3",
+      "priority": 50,
+      "valid_start": "2024-12-01 00:00:00",
+      "valid_end": "2024-12-31 23:59:59",
+      "show_rules": {
+        "min_app_version": "1.0.0",
+        "max_show_per_day": 2,
+        "only_wifi": false
+      }
+    }
+  ]
+}

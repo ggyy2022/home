@@ -1,0 +1,156 @@
+{
+  "code": 0,
+  "msg": "success",
+  "server_time": "2025-01-10 12:01:22",
+  "data": {
+    "tabbar_version": "2025.01.10.001",
+    "force_update": false,
+    "global_rules": {
+      "min_app_version": "1.0.0",
+      "max_app_version": "999.0",
+      "ios_audit_mode_disable": true,
+      "gray_percentage": 50,
+      "ab_group": "A"
+    },
+    "items": [
+      {
+        "id": "home",
+        "title": "首页",
+        "priority": 100,
+        "multi_icon": {
+          "default": {
+            "normal": "https://cdn.example.com/tab/home.png",
+            "selected": "https://cdn.example.com/tab/home_selected.png",
+            "md5_normal": "a1a2a3",
+            "md5_selected": "a1a2a4",
+            "size": { "width": 48, "height": 48 }
+          },
+          "dark": {
+            "normal": "https://cdn.example.com/tab/dark/home.png",
+            "selected": "https://cdn.example.com/tab/dark/home_sel.png",
+            "md5_normal": "bb22cc11",
+            "md5_selected": "cc33dd44"
+          },
+          "fallback": {
+            "normal": "local://tab/home_default.png",
+            "selected": "local://tab/home_default_sel.png"
+          }
+        },
+        "is_gif": false,
+        "rules": {
+          "min_app_version": "1.0.0",
+          "max_app_version": "999.0",
+          "gray_percentage": 100
+        },
+        "track": {
+          "click": "https://api.example.com/track/tab/home/click",
+          "show": "https://api.example.com/track/tab/home/show",
+          "download_success": "https://api.example.com/track/tab/home/dl_succ",
+          "download_fail": "https://api.example.com/track/tab/home/dl_fail"
+        }
+      },
+
+      {
+        "id": "discover",
+        "title": "发现",
+        "priority": 90,
+        "is_gif": true,
+        "gif_config": { "fps": 20, "loop": 0 },
+        "multi_icon": {
+          "default": {
+            "normal": "https://cdn.example.com/tab/discover.gif",
+            "selected": "https://cdn.example.com/tab/discover_sel.gif",
+            "backup_normal": "https://cdn-backup.example.com/tab/discover.gif",
+            "backup_selected": "https://cdn-backup.example.com/tab/discover_sel.gif",
+            "md5_normal": "ff1122",
+            "md5_selected": "ee3344"
+          },
+          "low_end_mode": {
+            "normal": "https://cdn.example.com/tab/discover.png",
+            "selected": "https://cdn.example.com/tab/discover_sel.png"
+          }
+        },
+        "rules": {
+          "min_app_version": "2.0.0",
+          "max_app_version": "999.0",
+          "device_level": ["high", "mid"],
+          "gray_percentage": 30
+        },
+        "track": {
+          "click": "https://api.example.com/track/tab/discover/click",
+          "show": "https://api.example.com/track/tab/discover/show"
+        }
+      },
+
+      {
+        "id": "publish",
+        "title": "",
+        "priority": 200,
+        "special_center_button": true,
+        "multi_icon": {
+          "default": {
+            "normal": "https://cdn.example.com/tab/publish.png",
+            "selected": "https://cdn.example.com/tab/publish.png",
+            "size": { "width": 70, "height": 70 }
+          }
+        },
+        "rules": { "gray_percentage": 100 },
+        "track": {
+          "click": "https://api.example.com/track/tab/publish/click"
+        }
+      },
+
+      {
+        "id": "message",
+        "title": "消息",
+        "priority": 80,
+        "is_gif": true,
+        "gif_config": { "fps": 15, "loop": -1 },
+        "multi_icon": {
+          "default": {
+            "normal": "https://cdn.example.com/tab/msg.gif",
+            "selected": "https://cdn.example.com/tab/msg_sel.gif"
+          }
+        },
+        "badge": {
+          "type": "num",
+          "api": "https://api.example.com/message/unread_count",
+          "refresh_interval": 30
+        },
+        "rules": {
+          "gray_percentage": 100,
+          "region_limit": ["CN", "JP"]
+        },
+        "track": {
+          "click": "https://api.example.com/track/tab/message/click",
+          "show": "https://api.example.com/track/tab/message/show"
+        }
+      },
+
+      {
+        "id": "profile",
+        "title": "我的",
+        "priority": 70,
+        "is_gif": true,
+        "gif_config": { "fps": 12, "loop": 3 },
+        "multi_icon": {
+          "default": {
+            "normal": "https://cdn.example.com/tab/me.png",
+            "selected": "https://cdn.example.com/tab/me_sel.gif"
+          },
+          "dark": {
+            "normal": "https://cdn.example.com/tab/dark/me.png",
+            "selected": "https://cdn.example.com/tab/dark/me_sel.gif"
+          }
+        },
+        "rules": {
+          "gray_percentage": 100
+        },
+        "track": {
+          "click": "https://api.example.com/track/tab/profile/click",
+          "show": "https://api.example.com/track/tab/profile/show"
+        }
+      }
+    ]
+  }
+}
